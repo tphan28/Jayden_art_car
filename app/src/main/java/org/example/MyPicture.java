@@ -36,11 +36,11 @@ public class MyPicture {
         SimpleGraphics.fillTriangle(395, 190, 420, 160, 445, 190);
 
         // Pine trees along the roadside, matching the photo
-        //drawPineTree(180, 220, 70);
-        //drawPineTree(230, 225, 55);
-        //drawPineTree(500, 210, 85);
-        //drawPineTree(555, 220, 65);
-        //drawPineTree(575, 225, 50);
+        drawPineTree(180, 220, 70);
+        drawPineTree(230, 225, 55);
+        drawPineTree(500, 210, 85);
+        drawPineTree(555, 220, 65);
+        drawPineTree(575, 225, 50);
         // Snowbank along the roadside
         SimpleGraphics.setFillColor("white");
         SimpleGraphics.fillRectangle(0, 220, 600, 30);
@@ -69,7 +69,7 @@ public class MyPicture {
     }
     */
     /** Draws a simple pine tree using stacked triangles and a trunk. */
-    /* 
+    
     private static void drawPineTree(double x, double baseY, double height) {
         double trunkWidth = height * 0.08;
         SimpleGraphics.setFillColor("#5a3a22");
@@ -83,7 +83,7 @@ public class MyPicture {
         SimpleGraphics.fillTriangle(x, topY + tierHeight * 0.5, x - tierWidth * 0.6, topY + tierHeight * 1.6, x + tierWidth * 0.6, topY + tierHeight * 1.6);
         SimpleGraphics.fillTriangle(x, topY + tierHeight * 1.1, x - tierWidth, topY + height * 0.85, x + tierWidth, topY + height * 0.85);
     }
-    */
+    
     /**
      * Draws a simple geometric car (silvery SUV, dark windows, black wheels
      * with light-colored rims), anchored by the bottom-left corner of its body.
