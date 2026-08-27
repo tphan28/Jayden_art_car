@@ -110,6 +110,10 @@ public class MyPicture {
         SimpleGraphics.setFillColor("#dcdcdc");
         SimpleGraphics.fillCircle(x + 25, y + 30, 6);
         SimpleGraphics.fillCircle(x + 115, y + 30, 6);
+
+        //add the sun
+        SimpleGraphics.setFillColor("yellow");
+        SimpleGraphics.fillCircle(500, 50, 40);
     }
     
     public static void main(String[] args) {
