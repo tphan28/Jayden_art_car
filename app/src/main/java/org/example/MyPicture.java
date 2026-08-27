@@ -17,11 +17,11 @@ public class MyPicture {
         SimpleGraphics.fillBackground("#7ec3dc");
 
         // Clouds: overlapping white circles clustered across the sky
-        //drawCloud(120, 70, 22);
-        //drawCloud(260, 50, 30);
-        //drawCloud(420, 90, 26);
-        //drawCloud(60, 130, 18);
-        //drawCloud(340, 130, 20);
+        drawCloud(120, 70, 22);
+        drawCloud(260, 50, 30);
+        drawCloud(420, 90, 26);
+        drawCloud(60, 130, 18);
+        drawCloud(340, 130, 20);
 
         // Distant snow-capped mountains along the horizon
         SimpleGraphics.setFillColor("#a9b7bf");
@@ -59,7 +59,7 @@ public class MyPicture {
         drawCar(220, 260);
     }
 
-    /** Draws a fluffy cloud as a cluster of overlapping circles. 
+     //Draws a fluffy cloud as a cluster of overlapping circles. 
     private static void drawCloud(double x, double y, double size) {
         SimpleGraphics.setFillColor("white");
         SimpleGraphics.fillCircle(x, y, size);
@@ -67,8 +67,8 @@ public class MyPicture {
         SimpleGraphics.fillCircle(x - size * 0.8, y + size * 0.2, size * 0.7);
         SimpleGraphics.fillCircle(x + size * 0.2, y - size * 0.4, size * 0.6);
     }
-    */
-    /** Draws a simple pine tree using stacked triangles and a trunk. */
+
+     //Draws a simple pine tree using stacked triangles and a trunk. 
     
     private static void drawPineTree(double x, double baseY, double height) {
         double trunkWidth = height * 0.08;
