@@ -17,11 +17,11 @@ public class MyPicture {
         SimpleGraphics.fillBackground("#7ec3dc");
 
         // Clouds: overlapping white circles clustered across the sky
-        drawCloud(120, 70, 22);
-        drawCloud(260, 50, 30);
-        drawCloud(420, 90, 26);
-        drawCloud(60, 130, 18);
-        drawCloud(340, 130, 20);
+        //drawCloud(120, 70, 22);
+        //drawCloud(260, 50, 30);
+        //drawCloud(420, 90, 26);
+        //drawCloud(60, 130, 18);
+        //drawCloud(340, 130, 20);
 
         // Distant snow-capped mountains along the horizon
         SimpleGraphics.setFillColor("#a9b7bf");
@@ -36,12 +36,11 @@ public class MyPicture {
         SimpleGraphics.fillTriangle(395, 190, 420, 160, 445, 190);
 
         // Pine trees along the roadside, matching the photo
-        drawPineTree(180, 220, 70);
-        drawPineTree(230, 225, 55);
-        drawPineTree(500, 210, 85);
-        drawPineTree(555, 220, 65);
-        drawPineTree(575, 225, 50);
-
+        //drawPineTree(180, 220, 70);
+        //drawPineTree(230, 225, 55);
+        //drawPineTree(500, 210, 85);
+        //drawPineTree(555, 220, 65);
+        //drawPineTree(575, 225, 50);
         // Snowbank along the roadside
         SimpleGraphics.setFillColor("white");
         SimpleGraphics.fillRectangle(0, 220, 600, 30);
@@ -57,10 +56,10 @@ public class MyPicture {
         }
 
         // The car, parked on the road
-        drawCar(220, 260);
+        //drawCar(220, 260);
     }
 
-    /** Draws a fluffy cloud as a cluster of overlapping circles. */
+    /** Draws a fluffy cloud as a cluster of overlapping circles. 
     private static void drawCloud(double x, double y, double size) {
         SimpleGraphics.setFillColor("white");
         SimpleGraphics.fillCircle(x, y, size);
@@ -68,8 +67,9 @@ public class MyPicture {
         SimpleGraphics.fillCircle(x - size * 0.8, y + size * 0.2, size * 0.7);
         SimpleGraphics.fillCircle(x + size * 0.2, y - size * 0.4, size * 0.6);
     }
-
+    */
     /** Draws a simple pine tree using stacked triangles and a trunk. */
+    /* 
     private static void drawPineTree(double x, double baseY, double height) {
         double trunkWidth = height * 0.08;
         SimpleGraphics.setFillColor("#5a3a22");
@@ -83,11 +83,12 @@ public class MyPicture {
         SimpleGraphics.fillTriangle(x, topY + tierHeight * 0.5, x - tierWidth * 0.6, topY + tierHeight * 1.6, x + tierWidth * 0.6, topY + tierHeight * 1.6);
         SimpleGraphics.fillTriangle(x, topY + tierHeight * 1.1, x - tierWidth, topY + height * 0.85, x + tierWidth, topY + height * 0.85);
     }
-
+    */
     /**
      * Draws a simple geometric car (silvery SUV, dark windows, black wheels
      * with light-colored rims), anchored by the bottom-left corner of its body.
      */
+    /* 
     private static void drawCar(double x, double y) {
         // Main body
         SimpleGraphics.setFillColor("#c7c7c7"); // silvery-white, matches reference photo
@@ -110,7 +111,7 @@ public class MyPicture {
         SimpleGraphics.fillCircle(x + 25, y + 30, 6);
         SimpleGraphics.fillCircle(x + 115, y + 30, 6);
     }
-
+    */
     public static void main(String[] args) {
         // Launch the window; only edit the starting canvas dimensions if you'd like to.
         SimpleGraphics.start(MyPicture::drawPicture, 600, 400);
