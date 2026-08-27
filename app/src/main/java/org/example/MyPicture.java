@@ -56,7 +56,7 @@ public class MyPicture {
         }
 
         // The car, parked on the road
-        //drawCar(220, 260);
+        drawCar(220, 260);
     }
 
     /** Draws a fluffy cloud as a cluster of overlapping circles. 
@@ -88,7 +88,7 @@ public class MyPicture {
      * Draws a simple geometric car (silvery SUV, dark windows, black wheels
      * with light-colored rims), anchored by the bottom-left corner of its body.
      */
-    /* 
+    
     private static void drawCar(double x, double y) {
         // Main body
         SimpleGraphics.setFillColor("#c7c7c7"); // silvery-white, matches reference photo
@@ -111,7 +111,7 @@ public class MyPicture {
         SimpleGraphics.fillCircle(x + 25, y + 30, 6);
         SimpleGraphics.fillCircle(x + 115, y + 30, 6);
     }
-    */
+    
     public static void main(String[] args) {
         // Launch the window; only edit the starting canvas dimensions if you'd like to.
         SimpleGraphics.start(MyPicture::drawPicture, 600, 400);
