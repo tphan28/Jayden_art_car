@@ -1,4 +1,6 @@
-# SimpleGraphics (Java / JavaFX)
+# Jayden_car (Java / JavaFX)
+
+![Scene with Car](image.png)
 
 Starter code for creating a static image with JavaFX's Canvas — the Java version of the tessellation
 starter used in the Intro to GitHub unit.
