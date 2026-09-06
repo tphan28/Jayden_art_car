@@ -16,6 +16,10 @@ public class MyPicture {
         // Sky: soft blue
         SimpleGraphics.fillBackground("#7ec3dc");
 
+        // Sun: orange circle in the top right corner
+        SimpleGraphics.setFillColor("orange");
+        SimpleGraphics.fillCircle(width - 60, 60, 35); // (centerX, centerY, radius)
+
         // Clouds: overlapping white circles clustered across the sky
         drawCloud(120, 70, 22);
         drawCloud(260, 50, 30);
@@ -110,6 +114,7 @@ public class MyPicture {
         SimpleGraphics.setFillColor("#dcdcdc");
         SimpleGraphics.fillCircle(x + 25, y + 30, 6);
         SimpleGraphics.fillCircle(x + 115, y + 30, 6);
+
     }
     
     public static void main(String[] args) {

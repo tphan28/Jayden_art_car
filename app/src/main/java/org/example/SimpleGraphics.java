@@ -218,4 +218,13 @@ public class SimpleGraphics extends Application {
         }
         return c;
     }
+    /** Draws a yellow sun in the top-right corner of the canvas. */
+    public static void drawSun(double width, double height) {
+        setFillColor("yellow");
+        double radius = 45;
+        double centerX = width - 75; // Positioned 75px from the right edge
+        double centerY = 75;        // Positioned 75px from the top edge
+        fillCircle(centerX, centerY, radius);
+    }
 }
+
